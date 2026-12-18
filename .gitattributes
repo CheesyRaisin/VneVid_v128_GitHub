@@ -1,0 +1,6 @@
+# Stable line endings; preserve two original mixed/CRLF files.
+* text=auto eol=lf
+web/app_v125_export.css -text
+winres.json -text
+*.png binary
+*.syso binary

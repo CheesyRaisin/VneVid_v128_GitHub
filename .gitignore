@@ -1,0 +1,26 @@
+# Скомпилированные файлы
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Папки зависимостей (если есть)
+/vendor/
+node_modules/
+
+# Папки сборки
+/dist/
+/build/
+
+# IDE и системные файлы
+.idea/
+.vscode/
+.vs/
+Thumbs.db
+.DS_Store
+
+# Переменные окружения
+.env

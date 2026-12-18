@@ -1,0 +1,13 @@
+{
+    "RT_GROUP_ICON": {
+        "#1": {
+            "0000": "web/favicon.png"
+        },
+        "#2": {
+            "0000": "web/session.png"
+        },
+        "#3": {
+            "0000": "web/results.png"
+        }
+    }
+}
